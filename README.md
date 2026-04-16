@@ -1,1 +1,2 @@
-# -ndices-de-precios-Qu-es-un-ndice-de-precios-
+# Indices-de-precios-Qué es-un-ndice-de-precios-
+Un número índice es una estimación estadística que se utiliza para mostrar los cambios cuantitativos en una variable o grupo de variables relacionadas, con respecto al tiempo u otra característica observable. El conjunto de las observaciones se denomina “serie”. La aplicación de los números índices es muy variada, y son frecuentemente utilizados por la mayoría de las ciencias. En Economía se utiliza un conjunto importante de los mismos, a fin de denotar la evolución global y sectorial de la actividad productiva. Entre ellos: los índices de precios, salarios, relación de intercambio, etc. 
